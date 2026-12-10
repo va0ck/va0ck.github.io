@@ -3,6 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="color-scheme" content="light dark">
 
         <title>Va0ck</title>
         <meta name="description" content="Va0ck Portfolio">
@@ -25,12 +26,21 @@
             h4 {
                 margin-bottom: -8px;
             }
+            button {
+                font: inherit;
+                color: inherit;
+                background: none;
+                border: none;
+                padding: 0;
+                cursor: pointer;
+                text-decoration: underline;
+            }
             @media (prefers-color-scheme: dark) {
                 body {
                     background-color: black;
                     color: white;
                 }
-                a:link {
+                a:link, button {
                     color: orange;
                     background-color: transparent;
                     text-decoration: none;
@@ -48,7 +58,7 @@
  █     █ █▄▄█ █  ██ █   ▀  █▀▄
   █    █ █  █ ▀████ █▄  ▄▀ █  █
    █  █     █       ▀███▀    █
-    █▐     █                ▀ 
+    █▐     █                ▀
           ▀</pre>
         <h3>sup, i'm va0ck.</h3>
         <p>i make stuff 4 fun.</p>
@@ -61,13 +71,12 @@
 
         <h4>work experience:</h4>
         <ul>
-            <li><a href="https://revelrys.com/" target="_blank">co-owner @ revelrys</a></li>
-            <li><a href="https://www.roblox.com/communities/5256665" target="_blank">dev @ ards.</a></li>
+            <!-- mdx:work -->
         </ul>
 
         <h4>oss [open source lol]:</h4>
         <ul>
-            <li><a href="http://va0ck.com/folder-net/" target="_blank">folder-net [old proj, dont rlly use it]</a></li>
+            <!-- mdx:oss -->
         </ul>
 
         <h4>contact:</h4>
@@ -76,5 +85,7 @@
             <li><a href="https://github.com/va0ck" target="_blank">github</a></li>
             <li>cannot contact atm</li>
         </ul>
+
+        <!-- mdx:dialogs -->
     </body>
 </html>
